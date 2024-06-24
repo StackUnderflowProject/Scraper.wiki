@@ -1,15 +1,15 @@
-#### getTeamMap(season: Int): Map<String, String>
+# getTeamMap(season: Int): Map<String, String>
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
   - `season`: An integer representing the season year for which team data is to be fetched.
 
-##### Description:
+## Description:
 
 This Kotlin function `getTeamMap` fetches team data (team names and their corresponding IDs) from the PrvaLiga website for a specified season. It uses web scraping techniques with the `skrape` library to extract data from the HTML structure of the webpage.
 
-##### Steps:
+## Steps:
 
 1. **URL Construction**:
 
@@ -29,7 +29,7 @@ This Kotlin function `getTeamMap` fetches team data (team names and their corres
 4. **Return**:
    - Returns a `Map<String, String>` (`teamMap`) containing team names as keys and their corresponding IDs as values.
 
-##### Example:
+## Example:
 
 ```kotlin
 fun main() {
@@ -47,9 +47,9 @@ fun main() {
 
 <hr>
 
-#### getTeams(teamMap: Map<String,String>, downloadLogo: Boolean): Teams
+# getTeams(teamMap: Map<String,String>, downloadLogo: Boolean): Teams
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
   - `teamMap`: A map of team names to their corresponding IDs on the website. If not provided, it defaults to the current year's teams.
@@ -57,11 +57,11 @@ fun main() {
 - **Returns:**
   - A `Teams` object containing all the fetched teams.
 
-##### Description:
+## Description:
 
 This Kotlin function `getTeams` is responsible for fetching football team data from the PrvaLiga website. It utilizes the `skrape` library to scrape HTML content and extract team information, including details like team president, director, and coach. The function allows downloading team logos locally if specified.
 
-##### Steps:
+## Steps:
 
 1. **Initialization**:
 
@@ -93,7 +93,7 @@ This Kotlin function `getTeams` is responsible for fetching football team data f
 6. **Return**:
    - Returns the populated `teams` object containing all the fetched team information.
 
-##### Example Usage:
+## Example Usage:
 
 ```kotlin
 fun main() {
@@ -115,9 +115,9 @@ fun main() {
 
 <hr>
 
-#### getStandings(season: Int, teams: Teams): Standings
+# getStandings(season: Int, teams: Teams): Standings
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
 
@@ -127,7 +127,7 @@ fun main() {
 - **Returns:**
   - A `Standings` object containing all the fetched standings.
 
-##### Steps:
+## Steps:
 
 1. **Initialization**:
 
@@ -154,7 +154,7 @@ fun main() {
 5. **Return**:
    - Returns the `standings` object containing all the fetched standings data.
 
-##### Example Usage:
+## Example Usage:
 
 ```kotlin
 fun main() {
@@ -184,9 +184,9 @@ fun main() {
 
 <hr>
 
-#### getStadiums(teamMap: Map<String,String>, teams: Teams, downloadImage: Boolean): Stadiums
+# getStadiums(teamMap: Map<String,String>, teams: Teams, downloadImage: Boolean): Stadiums
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
   - `teamMap`: A map of team names to their corresponding IDs on the website. If not provided, it defaults to the current year's teams.
@@ -195,11 +195,11 @@ fun main() {
 - **Returns:**
   - A `Stadiums` object containing all the fetched stadiums.
 
-##### Description:
+## Description:
 
 This Kotlin function `getStadiums` retrieves stadium data from the PrvaLiga website. It utilizes the `skrape` library to scrape HTML content and extract stadium information, including details such as stadium name, build year, capacity, and location. The function allows downloading stadium images locally if specified.
 
-##### Steps:
+## Steps:
 
 1. **Initialization**:
 
@@ -231,7 +231,7 @@ This Kotlin function `getStadiums` retrieves stadium data from the PrvaLiga webs
 6. **Return**:
    - Returns the populated `stadiums` object containing all the fetched stadium information.
 
-##### Example Usage:
+## Example Usage:
 
 ```kotlin
 fun main() {
@@ -256,9 +256,9 @@ fun main() {
 
 <hr>
 
-#### getMatches(season: Int, teams: Teams, stadiums: Stadiums): Matches
+# getMatches(season: Int, teams: Teams, stadiums: Stadiums): Matches
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
   - `season`: An integer representing the season year. If not provided, it defaults to the current year.
@@ -267,11 +267,11 @@ fun main() {
 - **Returns:**
   - A `Matches` object containing all the fetched matches.
 
-##### Description:
+## Description:
 
 This Kotlin function `getMatches` fetches match data from the PrvaLiga website for a specified season. It uses the `skrape` library to scrape HTML content and extract match information from the corresponding webpage. The function requires `Teams` and `Stadiums` objects to map team and stadium IDs to the extracted match data.
 
-##### Steps:
+## Steps:
 
 1. **Initialization**:
 
@@ -300,7 +300,7 @@ This Kotlin function `getMatches` fetches match data from the PrvaLiga website f
 6. **Return**:
    - Returns the populated `matches` object containing all the fetched match data.
 
-##### Example Usage:
+## Example Usage:
 
 ```kotlin
 fun main() {
@@ -335,19 +335,19 @@ fun main() {
 
 <hr>
 
-#### saveAllData(season: Int, fileType: FileType):
+# saveAllData(season: Int, fileType: FileType):
 
-##### Function Overview:
+## Function Overview:
 
 - **Parameters:**
   - `season`: An integer representing the season year. If not provided, it defaults to the current year.
   - `fileType`: A `FileType` enum value indicating the format in which to save the data (default: JSON).
 
-##### Description:
+## Description:
 
 This Kotlin function `saveAllData` automates the process of fetching and saving comprehensive sports data (teams, stadiums, standings, matches) for a specified season from the PrvaLiga website. The fetched data is then saved into files in a specified format (CSV, XML, or JSON) based on the provided `fileType`.
 
-##### Steps:
+## Steps:
 
 1. **Fetching Team Map**:
 
@@ -372,7 +372,7 @@ This Kotlin function `saveAllData` automates the process of fetching and saving 
 6. **Saving Data**:
    - Depending on the specified `fileType` (CSV, XML, JSON), saves the fetched data (teams, matches, stadiums, standings) into respective files.
 
-##### Example Usage:
+## Example Usage:
 
 ```kotlin
 fun main() {
