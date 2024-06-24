@@ -1,5 +1,3 @@
-RZSScraper
-
 # getTeams(season: Int): Teams
 
 ## Function Overview:
