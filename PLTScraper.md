@@ -1,5 +1,3 @@
-### PLTScraper
-
 #### getTeamMap(season: Int): Map<String, String>
 
 ##### Function Overview:
