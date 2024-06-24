@@ -1,6 +1,6 @@
 Follow the steps below to set up and run the project on your local machine.
 
-### Prerequisites
+# Prerequisites
 
 Before you begin, ensure you have the following installed on your system:
 
@@ -8,9 +8,9 @@ Before you begin, ensure you have the following installed on your system:
 - [Gradle](https://gradle.org/install/)
 - [Git](https://git-scm.com/)
 
-### Steps
+# Steps
 
-#### 1. Clone the Repository
+## 1. Clone the Repository
 
 First, clone the repository from GitHub to your local machine using the following command:
 
@@ -18,7 +18,7 @@ First, clone the repository from GitHub to your local machine using the followin
 git clone https://github.com/StackUnderflowProject/Scraper.git
 ```
 
-#### 2. Navigate to the Project Directory
+## 2. Navigate to the Project Directory
 
 Change into the project directory:
 
@@ -26,7 +26,7 @@ Change into the project directory:
 cd Scraper
 ```
 
-#### 3. Build the Project
+## 3. Build the Project
 
 Use Gradle to build the projet. Run the following command in project direcotry:
 
@@ -41,7 +41,7 @@ Use Gradle to build the projet. Run the following command in project direcotry:
   gradlew.bat build
   ```
 
-#### 4. Run the project
+## 4. Run the project
 
 Once the build is successful, you can run the project using Gradle:
 
