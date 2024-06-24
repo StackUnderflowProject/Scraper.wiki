@@ -6,7 +6,6 @@ and Basketball League ([Liga Nova KBM](https://www.eurobasket.com/Slovenia/baske
 
 # Table of contents
 
-- [Introduction](#introduction)
 - [Getting Started](https://github.com/StackUnderflowProject/Scraper/wiki/Getting-started)
 - [Installation](https://github.com/StackUnderflowProject/Scraper/wiki/Instalation)
 - [PLTScraper](https://github.com/StackUnderflowProject/Scraper/wiki/PLTScraper)
