@@ -1,5 +1,3 @@
-KZSScraper
-
 # getTeamUrlMap(): Map<Stirng, String>
 
 ## Function Overview:
