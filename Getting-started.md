@@ -1,10 +1,10 @@
-### Tools
+# Tools
 
 - Kotlin JDK version 21
 - Kotlin JVM verson 1.9.23
 - IDE for Kotlin (InteliJ IDEA)
 
-### Dependencies
+# Dependencies
 
 - [Skrape{it} Skrapeit » 1.1.5](https://mvnrepository.com/artifact/it.skrape/skrapeit/1.1.5)
   - A Kotlin-based testing/scraping/parsing library providing the ability to analyze and extract data from HTML (server & client-side rendered).
