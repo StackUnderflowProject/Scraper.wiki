@@ -6,11 +6,18 @@ and Basketball League ([Liga Nova KBM](https://www.eurobasket.com/Slovenia/baske
 
 # Table of contents
 
+- [Introduction](#introduction)
+- [Getting Started](https://github.com/StackUnderflowProject/Scraper/wiki/Getting-started)
+- [Installation](https://github.com/StackUnderflowProject/Scraper/wiki/Instalation)
+- [PLTScraper](https://github.com/StackUnderflowProject/Scraper/wiki/PLTScraper)
+- [RZSScraper](https://github.com/StackUnderflowProject/Scraper/wiki/RZSScraper)
+- [KZSScraper](https://github.com/StackUnderflowProject/Scraper/wiki/KZSScraper)
+- [Contributing](#contributing)
 
 
 # Contributing
 
-We welcome contributions to sLang! Whether you want to add new features, fix bugs, or improve documentation, your help is appreciated.
+We welcome contributions to the scrapers! Whether you want to add new features, fix bugs, or improve documentation, your help is appreciated.
 
 ## How to Contribute
 
