@@ -4,6 +4,11 @@ It fetches and processes data from the Slovenian Football League ([Prva liga Tel
 Handball League ([1. A DRŽAVNA MOŠKA ROKOMETNA LIGA](https://livestat.rokometna-zveza.si/#/liga/1155/sezona/70/lestvica))
 and Basketball League ([Liga Nova KBM](https://www.eurobasket.com/Slovenia/basketball-Liga-Nova-KBM.aspx)) websites.
 
+Whom might this be useful in addition to us. Perhaps you would like to create analytics and chart statistics with the data provided by this scraper. The scraper provides the following:
+- team data (name, location and personnel)
+- match data (when, where, who and how)
+- stadium / arena data (name and location)
+
 # Table of contents
 
 - [Getting Started](https://github.com/StackUnderflowProject/Scraper/wiki/Getting-started)
