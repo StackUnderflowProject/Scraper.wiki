@@ -69,4 +69,4 @@ Once the build is successful, you can run the project using Gradle, e.g. scrape 
   ./gradlew run --args='PLT 2024'
   ```
 
-This outputs four .json files containing the requested data.
+This outputs four .json files (teams, matches, stadiums, standings) containing the requested data.
