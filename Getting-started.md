@@ -63,8 +63,10 @@ Use Gradle to build the projet. Run the following command in project direcotry:
 
 ## 4. Run the project
 
-Once the build is successful, you can run the project using Gradle:
+Once the build is successful, you can run the project using Gradle, e.g. scrape all football data from PLT for the 2024 season:
 
   ```bash
-  ./gradlew run
+  ./gradlew run --args='PLT 2024'
   ```
+
+This outputs four .json files containing the requested data.
