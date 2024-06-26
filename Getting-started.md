@@ -56,28 +56,15 @@ cd Scraper
 
 Use Gradle to build the projet. Run the following command in project direcotry:
 
-- Linux:
-
   ```bash
   ./gradlew build
   ```
 
-- Windows:
-  ```cmd
-  gradlew.bat build
-  ```
 
 ## 4. Run the project
 
 Once the build is successful, you can run the project using Gradle:
 
-- Linux:
-
   ```bash
   ./gradlew run
-  ```
-
-- Windows:
-  ```cmd
-  gradlew.bat run
   ```
