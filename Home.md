@@ -12,7 +12,6 @@ Whom might this be useful in addition to us. Perhaps you would like to create an
 # Table of contents
 
 - [Getting Started](https://github.com/StackUnderflowProject/Scraper/wiki/Getting-started)
-- [Installation](https://github.com/StackUnderflowProject/Scraper/wiki/Instalation)
 - [PLTScraper](https://github.com/StackUnderflowProject/Scraper/wiki/PLTScraper)
 - [RZSScraper](https://github.com/StackUnderflowProject/Scraper/wiki/RZSScraper)
 - [KZSScraper](https://github.com/StackUnderflowProject/Scraper/wiki/KZSScraper)
