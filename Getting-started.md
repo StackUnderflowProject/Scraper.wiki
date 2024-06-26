@@ -1,9 +1,3 @@
-# Tools
-
-- Kotlin JDK version 21
-- Kotlin JVM verson 1.9.23
-- IDE for Kotlin (InteliJ IDEA)
-
 # Dependencies
 
 - [Skrape{it} Skrapeit » 1.1.5](https://mvnrepository.com/artifact/it.skrape/skrapeit/1.1.5)
@@ -28,6 +22,9 @@
   - Requires own api key
 
 Follow the steps below to set up and run the project on your local machine.
+
+# Tools
+- IDE for Kotlin ([InteliJ IDEA](https://www.jetbrains.com/idea/))
 
 # Prerequisites
 
